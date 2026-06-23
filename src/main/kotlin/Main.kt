@@ -4,7 +4,7 @@ package org.example
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 /*
-* 
+*
 *  1. Read Input from user for order [x]
 *  2. Use  Input to hold order in data structure. []
 *  3. Allow for editing of orders[]
