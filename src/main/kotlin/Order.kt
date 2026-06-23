@@ -1,7 +1,7 @@
 package org.example
 
-class Order(name: String, price: Double, specification: String) {
-    fun NameOrder() : String {
-        return "Name:name \nPrice:this.price"
+data class Order(var name: String, var price: Double, var specification: String) {
+    override fun toString(): String {
+        return "Name:$name \nPrice:${price}\nSpecification:${specification}"
     }
 }

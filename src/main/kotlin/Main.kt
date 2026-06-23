@@ -10,6 +10,11 @@ package org.example
 *  3. Allow for editing of orders[]
 *  4. Continue loop until quit is choosen[]
 * */
+fun MakeTrip() : Trip{
+    var orders = listOf<Order>(Order("Foo",1.0,"Foo"))
+    var trip =  Trip("Foo","Foo",orders)
+    return trip
+}
 
 fun main() {
     val name = "Kotlin"
